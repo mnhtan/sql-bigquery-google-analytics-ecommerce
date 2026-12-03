@@ -1,4 +1,18 @@
-# 🛒 Google Analytics Ecommerce Analysis | BigQuery SQL
+# Google Analytics Ecommerce Analysis
+
+Ten BigQuery SQL analyses explain how visitors find the store, convert, and contribute revenue across traffic sources, devices, and products.
+
+## At a glance
+
+[![Preview: Google Analytics Ecommerce Analysis](image/result/09_product_funnel_analysis_result.png)](image/result/09_product_funnel_analysis_result.png)
+
+Explore the [conversion-by-source results](image/result/04_conversion_rate_by_traffic_source_result.png), [product funnel](image/result/09_product_funnel_analysis_result.png), or [weekly revenue](image/result/10_weekly_cumulative_revenue_result.png).
+
+## Get started
+
+Open [ecommerce_bigquery.sql](query/ecommerce_bigquery.sql) in BigQuery and run the query sections against `bigquery-public-data.google_analytics_sample` as needed. The [result screenshots](image/result/) are available without a BigQuery account.
+
+---
 
 ![Project Cover](image/cover.png)
 
